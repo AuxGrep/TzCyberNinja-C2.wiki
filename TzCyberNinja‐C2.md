@@ -1,7 +1,6 @@
 # TzCyberNinja-C2 Documentation
+![2AEC9778-3D35-4110-A1FE-F85CA19FEB5D](https://github.com/user-attachments/assets/b258696e-3fb1-464d-93ca-b0eeb91b8c9e)
 
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/d91a25ae-ab43-4ec6-9069-461a2887ddfc" alt="TzCyberNinja Logo" width="200"/>
   
   [![Python Version](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org)
   [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
