@@ -101,7 +101,7 @@ Use `HELP` to see available commands:
 |---------|-------------|---------|
 | `lhost` | Set listener IP | `lhost 192.168.1.100` |
 | `lport` | Set listener port | `lport 4444` |
-| `iflag` | Agent verification flag | `iflag unique_identifier` |
+| `iflag` | Agent verification flag | `iflag index.html (this is recommended)` |
 
 ![Command Interface](https://github.com/user-attachments/assets/0eb3b6dd-1994-4e67-9134-a80c31cfb098)
 
