@@ -12,8 +12,10 @@ Hello!! This is @**AuxGrep**, Welcome to the **TzCyberNinja-C2** wiki!
 Press **'y'** to continue!!!!
 
 # Payloads
+1. choose option 1 to see and build payload
 <img width="702" alt="image" src="https://github.com/user-attachments/assets/747458c2-cc58-4066-9dd6-21be00464975" />
 
-
+2. Edit cmdshell-spwaned-silent(FUD).c and add your server(vps) IP and PORT on line 314 and 315
+<img width="733" alt="image" src="https://github.com/user-attachments/assets/d91a25ae-ab43-4ec6-9069-461a2887ddfc" />
 
 
