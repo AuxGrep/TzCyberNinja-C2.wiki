@@ -37,7 +37,7 @@ Welcome to **TzCyberNinja-C2**, a sophisticated Command and Control (C2) infrast
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/TzCyberNinja-C2.git
+git clone https://github.com/AuxGrep/TzCyberNinja-C2
 cd TzCyberNinja-C2
 ```
 
