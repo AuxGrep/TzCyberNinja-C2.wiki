@@ -44,6 +44,7 @@ cd TzCyberNinja-C2
 2. Install dependencies:
 ```bash
 pip3 install -r requirements.txt
+sudo apt install mingw-w64
 ```
 
 3. Verify installation:
