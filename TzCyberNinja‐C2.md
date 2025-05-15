@@ -20,8 +20,14 @@ Press **'y'** to continue!!!!
 
 # Payloads
 1. choose option 1 to see and build payload
-<img width="702" alt="image" src="https://github.com/user-attachments/assets/747458c2-cc58-4066-9dd6-21be00464975" />
+<img width="702" alt="image" src="https://github.com/user-attachments/assets/747458c2-cc58-4066-9dd6-21be00464975" /><br>
+
 <img width="1061" alt="image" src="https://github.com/user-attachments/assets/62db0bb5-3bfd-4ef1-bf57-c1a6e63412a0" />
+
+you can choose based on description as your choice to build and send to your target.
+
+2. How to delivery your Payload ?
+The C2 have a built-in FUD engine to silent download and execute payload from the Direct URL (eg: https://example.com/payload.exe<br>
 
 
 
